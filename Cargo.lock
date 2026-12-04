@@ -915,9 +915,9 @@ dependencies = [
 
 [[package]]
 name = "mail-auth"
-version = "0.16.0"
+version = "0.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0dbef8e085ffe0a2c2c7c4aaf7bbb2b38c2484a2167f704e3799ef93cfe9d5fe"
+checksum = "e81b3552c4f06dd96b339baed35bb85898b995dc908b4fd9125dee45f9ac8055"
 dependencies = [
  "aws-lc-rs",
  "aws-lc-sys",
@@ -1358,7 +1358,7 @@ dependencies = [
  "security-framework",
  "security-framework-sys",
  "webpki-root-certs",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
